@@ -1,0 +1,1 @@
+O Conteudo do Wiki está nas outras páginas.
